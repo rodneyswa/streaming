@@ -10,7 +10,6 @@ The camera is accessible via Wi-Fi at 192.168.108.75			 and can be fed to YouTub
 3. Run the NDI Virtual Input app
 4. Configure NDI Virtual Input by selecting UHD CAMERA at the bottom, then to the right select your camera: NDI HX2, 192.168.108.75
 
-
 ### 2. Streaming
 1. In Zoom or YouTube Studio, select NDI Virtual Camera for video
 2. Select NDI audio for audio
